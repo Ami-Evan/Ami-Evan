@@ -106,51 +106,19 @@
 
 </p>
 
----
+
 
 ## 🏆 Codeforces Stats
 
-<p align="center">
-
-  <a href="https://codeforces.com/profile/AB_evan">
-
-    <img
-      src="https://codeforces-readme-stats.vercel.app/api/card?username=AB_evan"
-      alt="Codeforces Stats"
-    />
-
-  </a>
-
-</p>
-
----
+<img src="https://codeforces-readme-stats.vercel.app/api/card?username=AB_evan" alt="Codeforces Stats" />
 
 ## 🐍 GitHub Contribution Snake
 
-<p align="center">
-
-  <picture>
-
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Ami-Evan/Ami-Evan/output/github-snake-dark.svg"
-    />
-
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Ami-Evan/Ami-Evan/output/github-snake.svg"
-    />
-
-    <img
-      src="https://raw.githubusercontent.com/Ami-Evan/Ami-Evan/output/github-snake.svg"
-      alt="GitHub Contribution Snake"
-    />
-
-  </picture>
-
-</p>
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ami-Evan/Ami-Evan/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ami-Evan/Ami-Evan/output/github-snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Ami-Evan/Ami-Evan/output/github-snake.svg" />
+</picture>
 
 ## 📚 Currently Learning
 
